@@ -1,0 +1,10 @@
+{
+  "name": "integra",
+  "version": "0.1.0",
+  "description": "Audit, maintain, and plan repository service integrations.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Integra",
+    "shortDescription": "Audit, maintain, and plan repository service integrations."
+  }
+}

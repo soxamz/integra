@@ -1,0 +1,31 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Audit and status",
+      "description": "Inventory integrations, refresh the evidence, and check current integration health.",
+      "skills": [
+        "init",
+        "refresh",
+        "status"
+      ]
+    },
+    {
+      "title": "Fixes and improvements",
+      "description": "Resolve confirmed defects and identify ways to improve existing integrations.",
+      "skills": [
+        "fix",
+        "suggest"
+      ]
+    },
+    {
+      "title": "Integration plans",
+      "description": "Plan the addition or replacement of a service.",
+      "skills": [
+        "plan",
+        "migrate"
+      ]
+    }
+  ]
+}

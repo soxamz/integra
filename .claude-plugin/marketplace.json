@@ -1,0 +1,13 @@
+{
+  "name": "integra-skills",
+  "owner": {
+    "name": "Integra"
+  },
+  "plugins": [
+    {
+      "name": "integra",
+      "source": "./",
+      "description": "Audit, maintain, and plan repository service integrations."
+    }
+  ]
+}
