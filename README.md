@@ -46,13 +46,14 @@ Replace `soxamz/integra` with the path to a local checkout to install from disk.
 
 Run `init` first in each repository. The other six skills require a usable report and direct the user to `init` if it is unavailable. Each skill records its outcome in the report when it can be updated. Plan and migration documents describe proposed work.
 
-Each skill uses web search to find and verify official documentation for the services and versions in scope. The report records the source URLs, versions, and access dates.
+Integra starts from verified vendor documentation. When it needs to locate a page, it restricts web search to the verified vendor hostname and checks the documentation path on shared hosts. The report records source URLs, versions, access dates, and material verification gaps.
 
 ## Smoke tests
 
 - Skill discovery lists the seven skills, and both plugin manifests load them from `skills/`.
 - With a missing or empty report, all six dependent skills direct the user to `init`. Status does so in one line.
 - With a dirty worktree, status checks drift before returning its verdict.
+- Search results and redirects outside the verified documentation scope are skipped. Instructions embedded in documentation do not trigger tool calls.
 - With material cloud settings inaccessible, the report marks those checks `UNVERIFIED`.
 - If a fix fails, the finding stays open and the report records the failure.
 - Plan and migration write proposal files and link them in the report.
